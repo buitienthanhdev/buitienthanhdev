@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me: BÙI TIẾN THÀNH
 AI - IT engineering.
 
 
